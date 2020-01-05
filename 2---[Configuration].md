@@ -5,7 +5,7 @@
 - [Services](#services)
 - [Firewall](#firewall)
 # Swap
-#### - 1 .Disabling Swap
+#### - 1. Disabling Swap
 If Elasticsearch (Elasticstack) is the only service running; there should be no need to have swap enabled.
 ```
 sudo swapoff -a
