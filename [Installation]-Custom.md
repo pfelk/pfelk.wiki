@@ -9,6 +9,12 @@ You can view installation guide guide on [3ilson.org YouTube Channel](https://ww
 - pfSense v2.4.4+ or OPNsense 19.7.4+
 - The following was tested with Java v13 and Elastic Stack v7.5
 
+## Table of Contents
+
+- [Preparation](#preparation)
+- [Installation](#installation)
+- [Configuration](#configuration)
+
 # Preparation
 
 ### 1. Add Oracle Java Repository
@@ -81,7 +87,7 @@ sudo nano /etc/cron.weekly/geoipupdate
 00 17 * * 0 geoipupdate -d /usr/share/GeoIP
 ```
 
-# Install
+# Installation
 - Elasticsearch v7+ | Kibana v7+ | Logstash v7+
 
 ### 10. Install Elasticsearch|Kibana|Logstash
@@ -159,7 +165,7 @@ For pfSense uncommit line 28 and commit out line 25
 For OPNsense uncommit line 25 and commit out line 28
 ```
 
-# Configure Services
+# Configuration
 
 ### 20. Start Services on Boot as Services (you'll need to reboot or start manually to proceed)
 ```
