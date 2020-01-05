@@ -2,6 +2,7 @@
 ## Table of Contents
 - [Disable Swap](#swap)
 - [Date/Time](#time)
+- [Services](#services)
 
 ## Swap
 #### - Disabling Swap
@@ -15,3 +16,27 @@ The box running this configuration will reports firewall logs based on its clock
 ```
 sudo timedatectl set-timezone EST
 ```
+# Services
+### Start Services on Boot as Services (you'll need to reboot or start manually to proceed)
+```
+sudo /bin/systemctl daemon-reload
+sudo /bin/systemctl enable elasticsearch.service
+sudo /bin/systemctl enable kibana.service
+sudo /bin/systemctl enable logstash.service
+```
+
+### Start Services Manually
+```
+systemctl start elasticsearch 
+systemctl start kibana 
+systemctl start logstash 
+```
+
+### Login to pfSense/OPNsense and Forward syslogs
+- In pfSense navigate to Status->System Logs, then click on Settings.
+- In OPNsense navigate to System->Settings->Logging
+- At the bottom check "Enable Remote Logging"
+- (Optional) Select a specific interface to use for forwarding
+- Enter the ELK local IP into the field "Remote log servers" with port 5140 (eg 192.168.100.50:5140)
+- Under "Remote Syslog Contents" check "Everything"
+- Click Save
