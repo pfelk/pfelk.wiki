@@ -3,36 +3,35 @@
 - [Disable Swap](#swap)
 - [Date/Time](#time)
 - [Services](#services)
-
+- [Firewall](#firewall)
 # Swap
-#### - Disabling Swap
+#### - 1 .Disabling Swap
 If Elasticsearch (Elasticstack) is the only service running; there should be no need to have swap enabled.
 ```
 sudo swapoff -a
 ```
 # Time
-#### - Configuration Date/Time Zone
+#### - 2. Configuration Date/Time Zone
 The box running this configuration will reports firewall logs based on its clock.  The command below will set the timezone to Eastern Standard Time (EST).  To view available timezones type `sudo timedatectl list-timezones`
 ```
 sudo timedatectl set-timezone EST
 ```
 # Services
-### Start Services on Boot as Services (you'll need to reboot or start manually to proceed)
+#### - 3a. Start Services on Boot as Services (you'll need to reboot or start manually to proceed)
 ```
 sudo /bin/systemctl daemon-reload
 sudo /bin/systemctl enable elasticsearch.service
 sudo /bin/systemctl enable kibana.service
 sudo /bin/systemctl enable logstash.service
 ```
-
-### Start Services Manually
+#### - 3b. Start Services Manually
 ```
 systemctl start elasticsearch 
 systemctl start kibana 
 systemctl start logstash 
 ```
-
-### Login to pfSense/OPNsense and Forward syslogs
+# Firewall 
+#### - 4. Login to pfSense/OPNsense and forward syslogs
 - In pfSense navigate to Status->System Logs, then click on Settings.
 - In OPNsense navigate to System->Settings->Logging
 - At the bottom check "Enable Remote Logging"
