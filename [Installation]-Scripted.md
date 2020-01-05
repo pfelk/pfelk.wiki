@@ -1,5 +1,7 @@
 ## Installation Guide (pfSense/OPNsense) + Elastic Stack 
-
+- [x] Automate Installation
+- [ ] Automate Configuration 
+- [ ] Build Repository (RPM) Installation
 ### Prerequisites
 - Ubuntu Server v18.04+ (Centos 8+ - Coming Soon)
 - pfSense v2.4.4+ or OPNsense 19.7.4+
@@ -10,6 +12,19 @@
 - [Configuration](#configuration)
 
 # Installation
+
+## 0. Download and Run Script
+```
+sudo wget https://raw.githubusercontent.com/a3ilson/pfelk/master/ez-pfelk-installer.sh
+```
+- Make the script executable 
+```
+sudo chmod +x ez-pfelk-installer.sh
+```
+- Execute the script 
+```
+sudo ./ez-pfelk-installer.sh
+```
 
 # Configuration 
 
