@@ -1,4 +1,4 @@
-# Welcome to (pfSense/OPNsense) + Elasticstack 
+# Configuring (pfSense/OPNsense) + Elasticstack 
 ## Table of Contents
 - [Disable Swap](#swap)
 - [Date/Time](#time)
