@@ -11,7 +11,7 @@ systemctl restart logstash
 ```
 - Check logs for errors:
 ```
-sudo nano /var/log/logstash/logstash-plain.log
+sudo nano /data/pfELK/logs/logstash-plain.log
 sudo nano /var/log/elasticsearch/elasticsearch.log
 ```
 - Check the Pipeline Viewer UI to visualize your pipeline
