@@ -1,1 +1,1 @@
-![pfelk dashboard](https://github.com/a3ilson/pfelk/raw/master/Images/Images/pfELK (Overview).png)
+![pfelk Overview](https://github.com/3ilson/pfelk/raw/master/Images/Images/pfELK-Overview.png)
