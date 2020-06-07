@@ -8,3 +8,5 @@ Additional options when utilizing **pfelk**:
   * For further details please visit: https://github.com/3ilson/ansible-pfelk
 * Ability to deploy the stack running on Docker containers
   * For further details please visit: https://github.com/3ilson/docker-pfelk
+* All the aforementioned deployments are covered with a CI pipeline
+  * You can check these here: https://travis-ci.org/github/3ilson
