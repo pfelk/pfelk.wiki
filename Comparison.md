@@ -1,11 +1,7 @@
-|   | ElasticStack (pfELK) | Grafana  | Splunk  |   |
-|---|---|---|---|---|
-|  Indexing Technology | Indexing Technology  |  Multiple (Graphite, Prometheus, InfluxDB, MySQL, PostgreSQL, and Elasticsearch) | Proprietary (C++)  |   |
-|Popularity (Google Trends)   | 1  |  3 | 2  |   |
-| Primary purpose  | Analyzing log messages (best for log analysis such as troubleshooting, forensics, security which it can generate graphs, reports, alerts, dashboards, and visualizations)  | Analyzing time series metrics from many datasources (best for performance analysis such as troubleshooting, forensics, security which can generate graphs, reports, alerts, dashboards, and visualizations) | Captures, indexes, and correlates real-time data in a searchable repository from which it can generate graphs, reports, alerts, dashboards, and visualizations  |   |
-| Querying  |  Most Powerfull | Each data source may require a different syntax  | Powerful  |   |
-| Dashboards  | Highly Customized  | Highly customized  | Alright  |   |
-| Data Collection  | Logstash/FileBeat  | Various | Log stash/FileBeat  |   |
-|  Cost |  Free/Cheap | Free/Cheap  | Expensive  |   |
-|  Target | All  | All  | Enterprise Market  |   |
-|   |   |   |   |   |
+1. **pfSense/OPNSense web GUI**: You have limited options to visualize and even search for certain log entries with the vanilla web interface provided by default. With **pfelk**, you can search by any of the GROK parsed fields of your events near-real-time leveraging Elasticsearch. You can freely customize the visualizations included with **pfelk**.
+2. **Using Filebeat with official Kibana dashboards**: To use these, you have to compile your own Filebeat on freeBSD. Eventually you can reach the limitations of the dashboards provided at index level. When using **pfelk** you don't have to compile anything since it uses the integrated forwarder. 
+3. **Graylog**: To observe your firewall traffic in its full extent with Graylog, you have to use and additional compnent, Grafana (with Elasticsearch datasource) to have useful visualizations. With **pfelk** you don't have to rely on any other additional components beside the ELK stack.
+4. **Splunk**: There are some solutions to incorporate your firewall traffic into Splunk, but these are mostly dated projects, with no real support/user base. Using **pfelk**, you have a stable community and support, making continuous changes to improve the solution.
+
+Additional functions when utilizing **pfelk**:
+* Ability to deploy the stack using ansible-playbook configuration management
