@@ -71,6 +71,8 @@ Add a new object using the "Add" button. Set the name to "Suricata", the Object 
   );
 };
 ````
+The host-override parameter may be required if Syslog-NG doesn't send the host as the source IP. This overrides the host value for the events when coming into logstash.
+
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%237.png)
 
 ## Step 5b
@@ -103,8 +105,12 @@ Add the final object, this time as an object type of "Destination"
    );
 };
 ````
+The ````failover( servers("192.168.0.10", "10.0.0.10") )```` parameter is only required where you have multiple logstash instances you want to send to. This doesn't duplicate logs, simply loadbalances endpoints.
 
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%239.png)
 
+## Step 6 (Optional)
 
-## Needs validation and further testing...
+If you have previously installed syslog-NG, you'll need to untick the following checkbox depicted below:
+
+![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%2310.png)
