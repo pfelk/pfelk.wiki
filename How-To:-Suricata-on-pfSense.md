@@ -2,9 +2,9 @@
 ## Reference RFC5424 and RFC3164
 
 # Step 1
-Create 02-inputs.conf
+Create 00-inputs.conf
 ````
-# 02-inputs.conf
+# 00-inputs.conf
 input {
   tcp {
     port => 5141
