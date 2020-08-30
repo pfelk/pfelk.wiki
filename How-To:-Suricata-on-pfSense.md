@@ -2,40 +2,16 @@
 ## Reference RFC5424 and RFC3164
 
 # Step 1
-Create 00-inputs.conf
-````
-# 00-inputs.conf
-input {
-  tcp {
-    port => 5141
-  }
-}
-
-filter {
-  if [host] == "192.168.0.1" {
-    mutate {
-      add_tag => [ "pf", "Ready" ]
-    }
-  }
-  if "pf" in [tags] {
-    grok {
-      match => { "message" => "<(?<[event][id]>.*)>%{SYSLOGTIMESTAMP:[event][created]}\s+(%{HOSTNAME:[hostname]}\s+)?%{DATA:labels}(?:\[%{POSINT:[event][id]}\])?: %{GREEDYDATA:pf_message}" }   
-    }
-  }
-}
-````
-
-# Step 2
 In the Suricata configuration, change the EVE output from Syslog to File. This will start writing logs to a local file on your pfSense system, which we can then use Syslog-NG to read and forward on.
 
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%232.png)
 
-# Step 3
+# Step 2
 Install syslog-NG from the pfSense package library
 
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%233.png)
 
-# Step 4
+# Step 3
 Enable syslog-NG
 
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%234.png)
@@ -49,10 +25,10 @@ Syslog-NG is comprised of three components. An input, processor and output.
 
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%236.png)
 
-# Step 5
+# Step 4
 The following example uses a wildcard pattern to find any files in sub-directories called eve.json. You can probably remove the program-override option if not needed for your scenario. This simply tags the "program" field in logstash with "suricata".
 
-## Step 5a 
+## Step 4a 
 Add a new object using the "Add" button. Set the name to "Suricata", the Object Type as "Source" and populate with the code included below.
 
 #### Object Type: Source
@@ -75,7 +51,7 @@ The host-override parameter may be required if Syslog-NG doesn't send the host a
 
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%237.png)
 
-## Step 5b
+## Step 4b
 Add another object, this time as an object type of "Log".
 
 #### Object Type: Log
@@ -90,7 +66,7 @@ Add another object, this time as an object type of "Log".
 ````
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%238.png)
 
-## Step 5c
+## Step 4c
 Add the final object, this time as an object type of "Destination"
 
 #### Object Type: Destination
@@ -109,7 +85,7 @@ The ````failover( servers("192.168.0.10", "10.0.0.10") )```` parameter is only r
 
 ![](https://github.com/3ilson/pfelk/raw/master/Images/wiki/pfSense-Suricata%239.png)
 
-## Step 6 (Optional)
+## Step 5 (Optional)
 
 If you have previously installed syslog-NG, you'll need to untick the following checkbox depicted below:
 
