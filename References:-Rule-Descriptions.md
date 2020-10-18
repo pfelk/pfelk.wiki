@@ -49,15 +49,16 @@ sudo nano /etc/logstash/conf.d/05-firewall.conf
 ```
 - Adjust the interface name(s) to correspond with your hardware (e.g. the interface below is referenced as ```igb0``` with a corresponding “Development” name for identification/filtering within pfELK).  Add/remove sections, depending on the number of interfaces.
 ```
-      # Change interface as desired
-        if [interface][name] =~ /^igb0$/ {
-          mutate {
-            add_field => { "[interface][alias]" => "DEV" }
-            add_field => { "[network][name]" => "Development" }
-        }
+    ### Change interface as desired ###
+    if [interface][name] =~ /^igb0$/ {
+      mutate {
+        add_field => { "[interface][alias]" => "WAN" }
+        add_field => { "[network][name]" => "FiOS" }
       }
+    }
 ```
 
 # Rule Sync & Generator Scripts
 [Rule Generation Script](https://github.com/3ilson/pfelk/blob/master/pfelk_rule_generator.sh)
-[Rule Sync Script](https://github.com/3ilson/pfelk/blob/master/pfelk_rule_sync.sh
+
+[Rule Sync Script](https://github.com/3ilson/pfelk/blob/master/pfelk_rule_sync.sh)
