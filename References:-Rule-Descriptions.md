@@ -53,7 +53,7 @@ sudo nano /etc/logstash/conf.d/05-firewall.conf
     if [interface][name] =~ /^igb0$/ {
       mutate {
         add_field => { "[interface][alias]" => "WAN" }
-        add_field => { "[network][name]" => "FiOS" }
+        add_field => { "[network][name]" => "ISP Provider" }
       }
     }
 ```
