@@ -55,4 +55,4 @@ Lines 3-22 are depicted below:
     }
   }
 ```
-Amend the value within the observer.name field(s) to distinguish between multiple instances. Repeat this section to add additional instances making sure you specific a unique observer.name to benefit from the standard dashboards which enable the ability to filter based on observer.name(s)
+Amend the value within the `observer.name` field(s) to distinguish between multiple instances. Repeat this section to add additional instances making sure you specific a unique `observer.name` to benefit from the standard dashboards which enable the ability to filter based on observer.name(s).  Additionally, the `observer.product` and `observer.serial_number` field values may be amended or removed as desired.
