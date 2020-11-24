@@ -5,8 +5,8 @@
 
 Additional benefits when utilizing **pfelk**:
 * Ability to deploy the stack using ansible-playbook configuration management
-  * For further details please visit: https://github.com/3ilson/ansible-pfelk
+  * For further details please visit: https://github.com/pfelk/ansible-pfelk
 * Ability to deploy the stack running on Docker containers
-  * For further details please visit: https://github.com/3ilson/docker-pfelk
+  * For further details please visit: https://github.com/pfelk/docker-pfelk
 * All the aforementioned deployments are covered with a CI pipeline
-  * You can check these here: https://travis-ci.org/github/3ilson
+  * You can check these here: https://travis-ci.org/github/pfelk
