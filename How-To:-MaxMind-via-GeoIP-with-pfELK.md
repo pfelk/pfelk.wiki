@@ -1,20 +1,20 @@
 # MaxMind 
-### 0. Add MaxMind Repository (Ubuntu Only)
+### 0a. Add MaxMind Repository (Ubuntu Only)
 ```
 sudo add-apt-repository ppa:maxmind/ppa
 ```
 
-### 1a. Install MaxMind (Ubuntu Only)
+### 0b. Install MaxMind (Ubuntu Only)
 ```
 sudo apt install geoipupdate
 ```
 
-### 1b. Download MaxMind (Debian Only)
+### 1a. Download MaxMind (Debian Only)
 ```
 wget https://github.com/maxmind/geoipupdate/releases/download/v4.3.0/geoipupdate_4.3.0_linux_amd64.deb
 ```
 
-### 1c. Install MaxMind (Debian Only)
+### 1b. Install MaxMind (Debian Only)
 ```
 apt install ./geoipupdate_4.3.0_linux_amd64.deb
 ```
