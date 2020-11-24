@@ -1,5 +1,5 @@
 # Customized Interfaces
-Mapping the correct `interface.name`, `interface.alias` and `network.name` fields via [05-firewall.conf](https://raw.githubusercontent.com/3ilson/pfelk/master/etc/logstash/conf.d/05-firewall.conf)
+Mapping the correct `interface.name`, `interface.alias` and `network.name` fields via [05-firewall.conf](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/logstash/conf.d/05-firewall.conf)
 
 ## 05-firewall.conf
 This configuration file enriches logs and specifically the `interface.name`, `interface.alias` and `network.name` fields. Each section is comprised of seven lines within the configuration file as follows:
