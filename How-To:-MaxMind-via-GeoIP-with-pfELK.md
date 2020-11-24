@@ -56,7 +56,7 @@ sudo nano /etc/cron.weekly/geoipupdate
 # pfELK with MaxMind
 
 ### 1. Amend `/etc/logstash/conf.d/30-geoip.conf`
-- Remove all instances of `###MaxMind-Required###`
+- Remove all instances of `#MMR#`
 
 ### 2. Restart Logstash
 - `systemctl restart Logstash.service`
