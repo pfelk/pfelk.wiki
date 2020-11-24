@@ -59,6 +59,6 @@ sudo nano /etc/logstash/conf.d/05-firewall.conf
 ```
 
 # Rule Sync & Generator Scripts
-[Rule Generation Script](https://github.com/3ilson/pfelk/blob/master/pfelk_rule_generator.sh)
+[Rule Generation Script](https://github.com/pfelk/pfelk/blob/master/pfelk_rule_generator.sh)
 
-[Rule Sync Script](https://github.com/3ilson/pfelk/blob/master/pfelk_rule_sync.sh)
+[Rule Sync Script](https://github.com/pfelk/pfelk/blob/master/pfelk_rule_sync.sh)
