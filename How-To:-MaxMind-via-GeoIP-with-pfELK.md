@@ -1,4 +1,9 @@
 # MaxMind
+### 0. Add MaxMind Repository
+```
+sudo add-apt-repository ppa:maxmind/ppa
+```
+
 ### 1. Install MaxMind
 ```
 sudo apt install geoipupdate
