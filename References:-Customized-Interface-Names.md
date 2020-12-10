@@ -1,7 +1,7 @@
 # Customized Interfaces
-Mapping the correct `interface.name`, `interface.alias` and `network.name` fields via [05-firewall.conf](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/logstash/conf.d/05-firewall.conf)
+Mapping the correct `interface.name`, `interface.alias` and `network.name` fields via [07-interfaces.conf](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/logstash/conf.d/07-interfaces.conf)
 
-## 05-firewall.conf
+## 07-interfaces.conf
 This configuration file enriches logs and specifically the `interface.name`, `interface.alias` and `network.name` fields. Each section is comprised of seven lines within the configuration file as follows:
 ```
     ### Change interface as desired ###
@@ -12,7 +12,7 @@ This configuration file enriches logs and specifically the `interface.name`, `in
       }
     }
 ```
-The section above is repeated as necessary to enrich additional interfaces. These may be revised, added or removed as desired. However, when amending, please ensure the syntax is adhered to otherwise Logstash will fail to start. 
+The section above is repeated as necessary to enrich additional interfaces. These may be revised, added or removed as desired. However, when amending, please ensure the syntax is adhered to otherwise Logstash may fail to start. 
 
 To amend the example above for a alternately named interface, alias and name we would amend those as depicted below:
 ```
