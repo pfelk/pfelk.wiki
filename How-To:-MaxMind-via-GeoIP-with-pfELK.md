@@ -58,6 +58,7 @@ sudo nano /etc/cron.weekly/geoipupdate
 ### 1. Amend 
 `/etc/logstash/conf.d/30-geoip.conf`
 - Remove all instances of `#MMR#`
+  - `sed -i 's/#MMR#//' /etc/logstash/conf.d/30-geoip.conf` or edit manually
 
 ### 2. Restart Logstash
 - `systemctl restart Logstash.service`
