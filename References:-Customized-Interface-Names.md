@@ -1,5 +1,5 @@
 # Customized Interfaces
-Mapping the correct `interface.name`, `interface.alias` and `network.name` fields via [40-interfaces.conf](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/logstash/conf.d/40-interfaces.conf)
+Mapping the correct `interface.name`, `interface.alias` and `network.name` fields via [20-interfaces.conf](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/logstash/conf.d/20-interfaces.conf)
 
 ## 40-interfaces.conf
 This configuration file enriches logs and specifically the `interface.name`, `interface.alias` and `network.name` fields. Each section is comprised of seven lines within the configuration file as follows:
