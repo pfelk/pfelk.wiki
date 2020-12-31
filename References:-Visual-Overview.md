@@ -11,5 +11,7 @@
 
 #References
 RFC 3164: https://tools.ietf.org/html/rfc3164
+
 RFC 5424: https://tools.ietf.org/html/rfc5424
+
 Logstash Patterns: https://github.com/logstash-plugins/logstash-patterns-core/blob/master/patterns/grok-patterns
