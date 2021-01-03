@@ -2,7 +2,7 @@
 ![pfelk Overview](https://github.com/pfelk/pfelk/blob/master/Images/pfELKOverview.PNG)
 
 
-# Initial GROK filtering via 01-inputs.conf
+# Initial GROK filtering via 03-filter
 ![Initial GROK](https://github.com/pfelk/pfelk/blob/master/Images/OPNsense%20GROK%20Example%20Breakdown.png)
 
 # Syslog RFC 5424
