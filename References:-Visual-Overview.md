@@ -1,5 +1,5 @@
 # Overview
-![pfelk Overview](https://github.com/pfelk/pfelk/blob/master/Images/pfELKOverview.PNG)
+![pfelk Overview](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/pfELK-Overview.PNG)
 
 
 # Initial GROK filtering via 03-filter.conf
