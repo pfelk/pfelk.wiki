@@ -6,7 +6,7 @@
 ![Initial GROK](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/OPNsense%20GROK%20Example%20Breakdown.png)
 
 # Syslog RFC 5424
-![Syslog RFC](https://github.com/pfelk/pfelk/blob/master/Images/wiki/Syslog%20-%20RFC%205424.png)
+![Syslog RFC](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/wiki/Syslog%20-%20RFC%205424.png)
 
 
 # References
