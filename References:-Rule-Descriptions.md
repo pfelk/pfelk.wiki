@@ -42,10 +42,10 @@ sudo nano /etc/logstash/conf.d/databases/rule-names.csv
 ```
 #### You must repeat step 1 (Rules) if you add new rules in pfSense and then restart logstash
 
-### 1d. Update firewall interfaces
-- Amend the ```05-firewall.conf``` file 
+### 1d. Update pfELK firewall interfaces
+- Amend the ```20-interfaces.conf``` file 
 ```
-sudo nano /etc/logstash/conf.d/05-firewall.conf
+sudo nano /etc/logstash/conf.d/20-interfaces.conf
 ```
 - Adjust the interface name(s) to correspond with your hardware (e.g. the interface below is referenced as ```igb0``` with a corresponding “Development” name for identification/filtering within pfELK).  Add/remove sections, depending on the number of interfaces.
 ```
