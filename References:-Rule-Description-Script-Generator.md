@@ -5,7 +5,7 @@ A copy/paste to pfELK is necessary.
 
 OPNsense/pfSense SSH:
 ```
-curl -LJO https://raw.githubusercontent.com/ShagoY/pfelk/master/pfelk_rule_generator.sh ; chmod +x pfelk_rule_generator.sh
+curl -LJO https://raw.githubusercontent.com/pfelk/pfelk/master/pfelk_rule_generator.sh; chmod +x pfelk_rule_generator.sh
 ```
 Then
 ```
@@ -14,7 +14,7 @@ Then
 
 From pfSense GUI:
 ```
-curl -LJO https://raw.githubusercontent.com/ShagoY/pfelk/master/pfelk_rule_generator.sh ; chmod +x pfelk_rule_generator.sh ; ./pfelk_rule_generator.sh --pf-opt1
+curl -LJO https://raw.githubusercontent.com/pfelk/pfelk/master/pfelk_rule_generator.sh; chmod +x pfelk_rule_generator.sh ; ./pfelk_rule_generator.sh --pf-opt1
 ```
 
 ## Rule Sync
@@ -23,7 +23,7 @@ This script allows you to automatically update your pfelk server (using SSH) eac
 You need a **SSH key** between OPNsense and pfELK.
 
 ```
-curl -LJO https://raw.githubusercontent.com/ShagoY/pfelk/master/pfelk_rule_generator.sh ; chmod +x pfelk_rule_generator.sh
+curl -LJO https://raw.githubusercontent.com/pfelk/pfelk/master/pfelk_rule_generator.sh; chmod +x pfelk_rule_generator.sh
 ```
 Then
 ```
