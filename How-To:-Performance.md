@@ -53,3 +53,8 @@ Reference: [elastic.co](https://www.elastic.co/guide/en/elasticsearch/reference/
     - Restart `systemctl restart logstash.service`
 
 Reference: [elastic.co](https://www.elastic.co/guide/en/logstash/7.10/performance-troubleshooting.html)
+
+
+## Elasticsearch Single-Node
+- If running elasticsearch as a single-node (sole instance) amend the following file `/etc/elasticsearch/elasticsearch.yml` with:
+`discovery.type: single-node`
