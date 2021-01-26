@@ -1,7 +1,19 @@
-## Elasticsearch Memory
-- By default, the minimum and maximum size is set to 1GB. However, for production, it is imperative to configure heap size for maximum Elasticsearch availability.
+## RAM Allocation
+
+🌵 Take into account your system configuration. For example, a system with 4GB of ram (minimum) should take into consideration that the OS, Elasticsearch, Logstash and Kibana all need ram and thus it must be dispersed effectively.  For systems with only 4GB of ram, do not adjust the settings prescribed below as doing so may prevent the required processes from running. 
+
+### Example Configuration:
+The 4GB example leaves minimal tweaking...However, a system with 16GB of ram might look like this:
+  - ~1GB for OS
+  - ~1GB for Kibana
+  - 4GB for Logstash
+  - 8GB for Elasticsearch 
+    - *NOTE* In addition to the allocated heap sizes, elasticsearch needs and works best with lots of RAM. In this particular example, there would be ~8GB for elasticsearch after OS and heap size allocations.
+
+## Elasticsearch
+- By default, the minimum and maximum size is set to 1GB. However, for production or a snappier response, it is imperative to configure the heap size for maximum Elasticsearch availability.
   - This is configured within the `jvm.options` file located `/etc/elasticsearch/jvm.options`
-  - Amend the Xms and Xmx to 1-32GB as depicted below:
+  - Amend and uncommit the Xms and Xmx to 1-32GB as depicted below:
 
 ```
 ## JVM configuration
@@ -14,19 +26,12 @@
 ## size to the same value. For example, to set
 ## the heap to 8 GB, set:
 ##
-## -Xms8g
-## -Xmx8g
+-Xms8g
+-Xmx8g
 ```
   - Save the changes and restart elasticsearch, to take effect
-    - Amend `nano /etc/elasticsearch/options.jvm`
+    - Amend `nano /etc/elasticsearch/jvm.options`
     - Restart `systemctl restart elasticsearch.service`
-
-🌵 Take into account your system configuration. For example, a system with 4GB of ram (minimum) should take into consideration that the OS, Elasticsearch, Logstash and Kibana all need ram and thus it must be dispersed effectively.  The 4GB example leaves minimal tweaking...However, a system with 16GB of ram might look like this:
-  - ~1GB for OS
-  - ~1GB for Kibana
-  - 4GB for Logstash
-  - 8GB for Elasticsearch 
-    - *NOTE* In addition to the allocated heap sizes, elasticsearch needs and works best with lots of RAM. In this particular example, there would be ~8GB for elasticsearch after OS and heap size allocations.
 
 Reference: [elastic.co](https://www.elastic.co/guide/en/elasticsearch/reference/master/tune-for-indexing-speed.html)
 
@@ -35,7 +40,7 @@ Reference: [elastic.co](https://www.elastic.co/guide/en/elasticsearch/reference/
   - This is configured within the `jvm.options` file located `/etc/logstash/jvm.options`
   - Amend the Xms and Xmx to 4-8GB as depicted below:
 ```
-## JVM configuration
+### JVM configuration
 
 # Xms represents the initial size of total heap space
 # Xmx represents the maximum size of total heap space
