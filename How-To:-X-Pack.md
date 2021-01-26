@@ -29,5 +29,8 @@ Default File Location `/etc/logstash/conf.d/50-outputs.conf`
   - `user => "logstash_system"`
   - `password => "changeme"`
 
+## Passwords
+To configure passwords for the built-in users, reference the following: https://www.elastic.co/guide/en/elasticsearch/reference/current/setup-passwords.html
+
 ## Reference
 - https://www.elastic.co/guide/en/elasticsearch/reference/current/built-in-users.html
