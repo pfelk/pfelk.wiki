@@ -49,7 +49,7 @@ Reference: [elastic.co](https://www.elastic.co/guide/en/elasticsearch/reference/
 -Xmx4g
 ```
   - Save the changes and restart logstash, to take effect
-    - Amend `nano /etc/logstash/options.jvm`
+    - Amend `nano /etc/logstash/jvm.options`
     - Restart `systemctl restart logstash.service`
 
 Reference: [elastic.co](https://www.elastic.co/guide/en/logstash/7.10/performance-troubleshooting.html)
