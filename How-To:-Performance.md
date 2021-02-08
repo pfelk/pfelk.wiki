@@ -58,3 +58,13 @@ Reference: [elastic.co](https://www.elastic.co/guide/en/logstash/7.10/performanc
 ## Elasticsearch Single-Node
 - If running elasticsearch as a single-node (sole instance) amend the following file `/etc/elasticsearch/elasticsearch.yml` with:
 `discovery.type: single-node`
+
+## Elasticsearch Data Location
+- By default Elasticsearch will save data to `var/lib/elasticsearch` but this may be adjusted, if desired, by amending the `elasticsearch.yml` file which is located at the following by default `/etc/elasticsearch/elasticsearch.yml`. 
+  - Example: the following data and logs for logstash will be stored `/var/pfelk/elasticsearch/logs` and `/var/pfelk/elasticsearch/data`
+    ```
+    path:
+    data: /var/pfelk/elasticsearch/data
+    logs: /var/pfelk/elasticsearch/logs
+    ```
+  - Reference: https://www.elastic.co/guide/en/elasticsearch/reference/current/settings.html
