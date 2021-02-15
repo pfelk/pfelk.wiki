@@ -32,7 +32,7 @@ Copy the entire results to your clipboard and past within the rule-names.csv as 
 ### 1c. Update the logstash configuration (Optional & pfSense Only)
 - Go back to the server you installed pfELK on.
 ```
-sudo nano /etc/logstash/conf.d/databases/rule-names.csv
+sudo nano /etc/pfelk/databases/rule-names.csv
 ```
 - Paste the the results from pfSense into the first blank line after `"0","null"` 
 - Example:
@@ -45,7 +45,7 @@ sudo nano /etc/logstash/conf.d/databases/rule-names.csv
 ### 1d. Update pfELK firewall interfaces
 - Amend the ```20-interfaces.conf``` file 
 ```
-sudo nano /etc/logstash/conf.d/20-interfaces.conf
+sudo nano /etc/pfelk/conf.d/20-interfaces.conf
 ```
 - Adjust the interface name(s) to correspond with your hardware (e.g. the interface below is referenced as ```igb0``` with a corresponding “Development” name for identification/filtering within pfELK).  Add/remove sections, depending on the number of interfaces.
 ```
@@ -59,6 +59,6 @@ sudo nano /etc/logstash/conf.d/20-interfaces.conf
 ```
 
 # Rule Sync & Generator Scripts
-[Rule Generation Script](https://github.com/pfelk/pfelk/blob/master/pfelk_rule_generator.sh)
+[Rule Generation Script](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/pfelk/scripts/pfelk_rule_generator.sh)
 
-[Rule Sync Script](https://github.com/pfelk/pfelk/blob/master/pfelk_rule_sync.sh)
+[Rule Sync Script](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/pfelk/scripts/pfelk_rule_sync.sh)
