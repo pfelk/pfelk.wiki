@@ -1,5 +1,5 @@
 ## Rule Generator
-[**pfelk_rule_generator.sh**](https://raw.githubusercontent.com/pfelk/pfelk/master/pfelk_rule_generator.sh)
+[**pfelk_rule_generator.sh**](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/pfelk/scripts/pfelk_rule_generator.sh)
 This script allows you to create a file containing the descriptions of your rules.
 A copy/paste to pfELK is necessary.
 
