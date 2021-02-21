@@ -59,6 +59,6 @@ sudo nano /etc/pfelk/conf.d/20-interfaces.conf
 ```
 
 # Rule Sync & Generator Scripts
-[Rule Generation Script](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/pfelk/scripts/pfelk_rule_generator.sh)
+[Rule Generation Script](https://raw.githubusercontent.com/pfelk/pfelk/main/etc/pfelk/scripts/pfelk_rule_generator.sh)
 
-[Rule Sync Script](https://raw.githubusercontent.com/pfelk/pfelk/master/etc/pfelk/scripts/pfelk_rule_sync.sh)
+[Rule Sync Script](https://raw.githubusercontent.com/pfelk/pfelk/main/etc/pfelk/scripts/pfelk_rule_sync.sh)
