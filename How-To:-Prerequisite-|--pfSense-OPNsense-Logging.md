@@ -18,6 +18,8 @@
   - ⚠️ Configuring for pfSense 2.5.0 will be posted upon release
   - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/main/Images/wiki/prerequisite_pfSense.png)
 
+🗒️ pfSense by default utilizes BSD Syslog by default which truncates messages beyond 1024 bytes per packet and lacks precision time that is insufficient for most analysis involving attacks. Version 2.5.0 added IETF (pfSense refers to it as syslog (RFC 5424)) which is better than the default BSD syslog format but still insufficient for a pivotal security device.  Syslog-NG is an optional package for pfSense (native on OPNsense - not sure why pfSense didn't make it native) offering better capability than their (pfSense) options. Syslog-NG allows for additional filtering, buffering, TCP and TLS (encryption/confidentiality) etc...
+
 ## OPNsense
 
 1️⃣System>>2️⃣Settings>>3️⃣Logging/Targets
