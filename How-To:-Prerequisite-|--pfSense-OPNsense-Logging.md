@@ -16,7 +16,7 @@
   - Remote Syslog Contents = Everything 
   - 5️⃣ - Save
   - ⚠️ Configuring for pfSense 2.5.0 will be posted upon release
-  - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/wiki/prerequisite_pfSense.png)
+  - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/main/Images/wiki/prerequisite_pfSense.png)
 
 ## OPNsense
 
@@ -32,7 +32,7 @@
   - Port = `5140`
   - Description = `User Defined - e.g. My Firewall`
   - 5️⃣ - Save
-  - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/wiki/prerequisite_OPNsense.png)
+  - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/main/Images/wiki/prerequisite_OPNsense.png)
 
 
 # Firewall Logging
@@ -46,7 +46,7 @@
   - Local Logging = ✔️ - Unless you desire to have both local and remote logs
   - 5️⃣ - Save
   - ⚠️ Configuring for pfSense 2.5.0 will be posted upon release
-  - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/wiki/prerequisite_pfSense_logging.png)
+  - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/main/Images/wiki/prerequisite_pfSense_logging.png)
 
 ## OPNSense - Logging
 1️⃣System>>2️⃣Settings>>3️⃣Logging
@@ -55,4 +55,4 @@
   - Web Server Log = ✔️ 
   - Local Logging = ✔️ - Unless you desire to have both local and remote logs
   - 5️⃣ - Save
-  - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/wiki/prerequisite_OPNsense_logging.png)
+  - 🖼️ [Reference Image](https://raw.githubusercontent.com/pfelk/pfelk/main/Images/wiki/prerequisite_OPNsense_logging.png)
