@@ -31,7 +31,7 @@
   - ⚠️ Do not delete or remove default indices
 4. Click "Save Changes"
 
-5. Screen Shot Reference: ![SIEM](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/wiki/SIEM-001.png)
+5. Screen Shot Reference: ![SIEM](https://raw.githubusercontent.com/pfelk/pfelk/main/Images/wiki/SIEM-001.png)
 
 
 ## 🅱️ Preventing Log URLs from Crashing Kibana 
@@ -39,7 +39,7 @@
 2. Scroll down until you reach "General" and locate "Store URLs in session storage" or simply search by inputting "security in the search window
 3. Toggle option to "On"
 4. Click "Save Changes"
-5. Screen Shot Reference: ![SIEM](https://raw.githubusercontent.com/pfelk/pfelk/master/Images/wiki/SIEM-002.png)
+5. Screen Shot Reference: ![SIEM](https://raw.githubusercontent.com/pfelk/pfelk/main/Images/wiki/SIEM-002.png)
 
 ## Done
 ⛔ No further support for Kibana's SIEM beyond pfELK data conforming too ECS.  However, any improvements are welcomed.
