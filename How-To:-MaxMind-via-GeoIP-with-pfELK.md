@@ -61,4 +61,4 @@ sudo nano /etc/cron.weekly/geoipupdate
   - `sed -i 's/#MMR#//' /etc/pfelk/conf.d/30-geoip.conf` or edit manually
 
 ### 2. Restart Logstash
-- `systemctl restart Logstash.service`
+- `systemctl restart logstash.service`
