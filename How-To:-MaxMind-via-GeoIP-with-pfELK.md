@@ -36,7 +36,7 @@ EditionIDs GeoLite2-City GeoLite2-Country GeoLite2-ASN
 ```
 - Modify line 18 as follows:
 ```
-DatabaseDirectory /var/lib/GeoIP/
+DatabaseDirectory /etc/pfelk/GeoIP/
 ```
 
 ### 3. Download Maxmind Databases
