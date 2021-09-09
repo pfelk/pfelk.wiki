@@ -10,13 +10,14 @@ sudo apt install geoipupdate
 ```
 
 ### 1a. Download MaxMind (Debian Only)
+Alternate versions available here: https://github.com/maxmind/geoipupdate/releases
 ```
-wget https://github.com/maxmind/geoipupdate/releases/download/v4.7.1/geoipupdate_4.7.1_linux_amd64.deb
+wget https://github.com/maxmind/geoipupdate/releases/download/v4.8.0/geoipupdate_4.8.0_linux_amd64.deb
 ```
 
 ### 1b. Install MaxMind (Debian Only)
 ```
-apt install ./geoipupdate_4.7.1_linux_amd64.deb
+apt install ./geoipupdate_4.8.0_linux_amd64.deb
 ```
 
 ### 2. Configure MaxMind
