@@ -57,7 +57,7 @@ sudo nano /etc/cron.weekly/geoipupdate
 # pfELK with MaxMind
 
 ### 1. Amend 
-`/etc/logstash/conf.d/30-geoip.conf`
+`/etc/pfelk/conf.d/30-geoip.conf`
 - Remove all instances of `#MMR#`
   - `sed -i 's/#MMR#//' /etc/pfelk/conf.d/30-geoip.conf` or edit manually
 
