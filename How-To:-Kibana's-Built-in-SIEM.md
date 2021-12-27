@@ -18,16 +18,16 @@
 1. Navigate to ≡ (Menu) >> Stack Management (Under Management Header) >> Advanced Settings (Under Kibana Header)
 2. Scroll down until you reach "Security Solution" or simply search by inputting "security" in the search window
 3. Add the following, as needed, for SIEM inclusion
-  - `pfelk-captive-*, pfelk-dhcp-*, pfelk-firewall-*, pfelk-haproxy-*, pfelk-snort-*, pfelk-suricata-*, pfelk-squid-*, pfelk-unbound-*`
+  - `*-pfelk-captive*, *-pfelk-dhcp*, *-pfelk-firewall*, *-pfelk-haproxy*, *-pfelk-snort*, *-pfelk-suricata*, *-pfelk-squid*, *-pfelk-unbound*`
     - Individually 
-      - `pfelk-captive-*`
-      - `pfelk-dhcp-*`
-      - `pfelk-firewall-*`
-      - `pfelk-haproxy-*`
-      - `pfelk-snort-*`
-      - `pfelk-suricata-*`
-      - `pfelk-squid-*`
-      - `pfelk-unbound-*`
+      - `*-pfelk-captive*`
+      - `*-pfelk-dhcp*`
+      - `*-pfelk-firewall*`
+      - `*-pfelk-haproxy*`
+      - `*-pfelk-snort*`
+      - `*-pfelk-suricata*`
+      - `*-pfelk-squid*`
+      - `*-pfelk-unbound*`
   - ⚠️ Do not delete or remove default indices
 4. Click "Save Changes"
 
