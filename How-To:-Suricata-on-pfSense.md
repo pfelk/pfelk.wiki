@@ -76,7 +76,7 @@ Add the final object, this time as an object type of "Destination"
 ````
 {
    tcp("logstash.local"
-   port(5040)
+   port(5140)
    failover( servers("192.168.0.10", "10.0.0.10") )
    );
 };
