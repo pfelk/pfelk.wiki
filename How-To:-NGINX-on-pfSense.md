@@ -55,4 +55,4 @@ EOD;
 
 10. Click **Save** to save the file
 11.  Refer to the image below with the modified http section for reference
-![Edit System inc](https://user-images.githubusercontent.com/23560313/152237553-5b037862-d5f5-4028-9abb-c2a9374424fd.png)
+![Edit System inc](https://raw.githubusercontent.com/pfelk/pfelk/main/Images/wiki/pfSense-NGINX%231.png)
