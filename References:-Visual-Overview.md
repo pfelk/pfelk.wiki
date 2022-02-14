@@ -15,3 +15,5 @@
 - RFC 5424: https://tools.ietf.org/html/rfc5424
 
 - Logstash Patterns: https://github.com/logstash-plugins/logstash-patterns-core/blob/main/patterns/grok-patterns
+
+- ECS: https://github.com/elastic/ecs
