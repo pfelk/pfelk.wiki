@@ -33,3 +33,7 @@ PUT _component_template/zeroreplicas
 ```
   - Then edit the desired index template and add the zeroreplicas component template
 ![Screen Shot 2022-02-21 at 8 07 49 PM](https://user-images.githubusercontent.com/16884679/155045063-944108d7-26ca-4b27-9359-d79aa91e6610.png)
+
+
+
+Reference: https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-update-settings.html
