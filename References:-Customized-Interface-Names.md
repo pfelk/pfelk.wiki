@@ -1,7 +1,7 @@
 # Customized Interfaces
-Mapping the correct `interface.name`, `interface.alias` and `network.name` fields via [20-interfaces.conf](https://raw.githubusercontent.com/pfelk/pfelk/main/etc/pfelk/conf.d/20-interfaces.conf)
+Mapping the correct `interface.name`, `interface.alias` and `network.name` fields via [20-interfaces.pfelk](https://raw.githubusercontent.com/pfelk/pfelk/main/etc/pfelk/conf.d/20-interfaces.pfelk)
 
-## 20-interfaces.conf
+## 20-interfaces.pfelk
 This configuration file enriches logs and specifically the `interface.name`, `interface.alias` and `network.name` fields. Each section is comprised of seven lines within the configuration file as follows:
 ```
     ### Change interface as desired ###
