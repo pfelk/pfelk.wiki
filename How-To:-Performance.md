@@ -67,4 +67,4 @@ Reference: [elastic.co](https://www.elastic.co/guide/en/logstash/7.10/performanc
     data: /var/pfelk/elasticsearch/data
     logs: /var/pfelk/elasticsearch/logs
     ```
-  - Reference: https://www.elastic.co/guide/en/elasticsearch/reference/current/settings.html
+  - Reference: https://www.elastic.co/guide/en/cloud-enterprise/current/ece-hardware-prereq.html
