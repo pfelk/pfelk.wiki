@@ -1,9 +1,9 @@
 ## RAM Allocation
 
-🌵 Take into account your system configuration. For example, a system with 4GB of ram (minimum) should take into consideration that the OS, Elasticsearch, Logstash and Kibana all need ram and thus it must be dispersed effectively.  For systems with only 4GB of ram, do not adjust the settings prescribed below as doing so may prevent the required processes from running. 
+🌵 Take into account your system configuration. For example, a system with 8GB of ram (minimum) should take into consideration that the OS, Elasticsearch, Logstash and Kibana all need ram and thus it must be dispersed effectively.  For systems with only 8GB of ram, do not adjust the settings prescribed below as doing so may prevent the required processes from running. 
 
 ### Example Configuration:
-The 4GB example leaves minimal tweaking...However, a system with 16GB of ram might look like this:
+The 8GB example leaves minimal tweaking...However, a system with 16GB of ram might look like this:
   - ~1GB for OS
   - ~1GB for Kibana
   - 4GB for Logstash
