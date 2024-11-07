@@ -11,9 +11,9 @@ The [45-enhanced_private.pfelk](https://raw.githubusercontent.com/pfelk/pfelk/re
   - Below is an example of an amended [private-hostnames.csv](https://raw.githubusercontent.com/pfelk/pfelk/main/etc/pfelk/databases/private-hostnames.csv) file with three lookup values
     ```
     "IP","Hostname"
-    "192.168.0.1", "OPNsense"
-    "192.168.0.2", "Laptop"
-    "192.168.0.3", "Computer"
+    192.168.0.1, OPNsense
+    192.168.0.2, Laptop
+    192.168.0.3, Computer
     ```
   - This would yield the following new field
     - `host.hostname` when an `source.ip` or `destination.ip` matched one of those specified in the [private-hostnames.csv](https://raw.githubusercontent.com/pfelk/pfelk/main/etc/pfelk/databases/private-hostnames.csv) file
