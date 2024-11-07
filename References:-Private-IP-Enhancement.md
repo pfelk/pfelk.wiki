@@ -1,4 +1,4 @@
-## 🅰️ Hostnames Enrichment - 49-enhanced_private.conf
+## 🅰️ Hostnames Enrichment - 45-enhanced_private.conf
 
 ### Hostname - Lines #9-34
 The [49-enhanced_private.conf](https://raw.githubusercontent.com/pfelk/pfelk/main/etc/pfelk/conf.d/49-enhanced_private.conf) hostnames are added based on the `client.ip` field which performers a dictionary lookup within the file located at the following: `/etc/pfelk/databases/private-hostnames.csv`
